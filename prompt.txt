@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "The Funniest One-Line Note You'd Stick on a Bathroom Mirror": one original funny, warm line (1-140 chars) a real person would stick on a bathroom mirror, written by main.py to /output/entry.txt.
